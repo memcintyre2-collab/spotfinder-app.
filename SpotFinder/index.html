@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpotFinder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>SpotFinder</h1>
+    <p>Discover the best student-friendly meals, study spots, activities, and events near campus.</p>
+  <p style="margin-top: 10px; font-size: 0.95rem;">
+  Use filters or Surprise Me to find your next spot around campus.
+</p>
+  </header>
+
+  <section class="filters">
+    <input type="text" id="searchInput" placeholder="Search places..." />
+
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="meal">Meal</option>
+      <option value="study">Study</option>
+      <option value="activity">Activity</option>
+      <option value="event">Event</option>
+    </select>
+
+    <select id="budgetFilter">
+      <option value="all">All Budgets</option>
+      <option value="free">Free</option>
+      <option value="cheap">Cheap</option>
+      <option value="medium">Medium</option>
+    </select>
+
+    <select id="vibeFilter">
+      <option value="all">All Vibes</option>
+      <option value="quiet">Quiet</option>
+      <option value="social">Social</option>
+      <option value="fun">Fun</option>
+      <option value="late-night">Late-Night</option>
+    </select>
+
+    <button id="resetBtn">Reset</button>
+    <button id="surpriseBtn">Surprise Me</button>
+
+ <section class="tabs">
+  <button id="allPlacesTab">All Places</button>
+  <button id="favoritesTab">Favorites</button>
+  <button id="ratedTab">Rated</button>
+  <button id="myPlacesTab">My Places</button>
+</section>
+
+</section>
+
+ <section id="myPlacesPage" class="my-places-page hidden">
+  <h2>My Places</h2>
+
+  <h3>Favorites</h3>
+  <div id="favoritePlacesList" class="results"></div>
+
+  <h3>Rated Places</h3>
+  <div id="ratedPlacesList" class="results"></div>
+</section>
+
+<p id="resultCount" class="result-count"></p>
+<section id="results" class="results"></section>
+  
+<script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
